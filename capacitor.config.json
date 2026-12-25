@@ -1,0 +1,9 @@
+{
+  "appId": "com.aksharaboutique.app",
+  "appName": "Akshara Boutique",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
